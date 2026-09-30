@@ -391,3 +391,18 @@ $yaru_popup_radius: $modal_radius * 1.05;
     &:insensitive { color: $fg_color; }
   }
 }
+// ============================================================================
+// App Grid Pagination Dot 
+// ============================================================================
+.page-indicator-icon {
+  width: 16px !important;
+  height: 6px !important;
+  border-radius: 3px !important;
+  background-color: rgba(255, 255, 255, 0.3) !important;
+  transition-duration: 400ms !important;
+
+  &:checked, &:active {
+    width: 32px !important;
+    background-color: -st-accent-color !important;
+  }
+}
